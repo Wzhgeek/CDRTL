@@ -1,0 +1,59 @@
+# Author: 王梓涵 <wangzh011031@163.com>
+# ============================================================
+# 特征提取配置
+# ============================================================
+# 继承基础配置
+
+# 数据源配置
+data:
+  subgraphs_path: "/mnt/3M/chbmit-allchannels/matrix/Cutoff_0_1.npy"
+  labels_path: "/mnt/3M/chbmit-allchannels/y_labels.npy"
+  patient_ids_path: "/mnt/3M/chbmit-allchannels/patient_ids.npy"
+  output_dir: "/mnt/3M/chbmit-allchannels/feature"
+
+# 实验配置
+experiment:
+  name: "feature_extraction"
+  random_seed: 42
+
+# 动力学模式
+dynamics:
+  mode: "lorenz"
+
+# Lorenz 配置
+lorenz:
+  enabled: true
+  coupling_strength: 0.42
+  coupling_mode: "xyz_all"
+  dt: 0.01
+  total_steps: 3000
+  steady_steps: 1000
+  components: ["x", "y", "z"]
+  statistics: ["mean", "max", "min", "median", "var", "std"]
+  visualization:
+    enabled: true
+    scales_to_show: [0, 4, 9]
+
+# TDA 配置
+tda:
+  spectral:
+    enabled: true
+    features: ["sum", "mean", "std"]
+  topological:
+    enabled: true
+    # method: ripser 或 pthl（Gudhi PTHL Hodge–Laplacian，[beta0, beta1, lambda1_min_nonzero]）
+    method: "ripser"
+    max_dimension: 1
+    max_edge_length: 1.0
+    persistence_threshold: 0.00002
+
+# 处理配置
+processing:
+  num_scale_workers: 10
+  batch_size: 100
+  verbose: true
+
+# 可视化配置
+visualization:
+  enabled: true
+  dpi: 150

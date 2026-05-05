@@ -1,0 +1,6 @@
+{
+  "learning_rate": 0.005,
+  "max_depth": 3,
+  "n_estimators": 300,
+  "subsample": 1.0
+}

@@ -1,0 +1,41 @@
+# Author: 王梓涵 <wangzh011031@163.com>
+# ============================================================
+# 矩阵生成配置
+# ============================================================
+# 继承基础配置
+
+# 数据输入配置
+data:
+  x_data_path: "/mnt/3M/chbmit-allchannels/x_data.npy"
+  y_labels_path: "/mnt/3M/chbmit-allchannels/y_labels.npy"
+  patient_ids_path: "/mnt/3M/chbmit-allchannels/patient_ids.npy"
+
+# 实验配置
+experiment:
+  name: "matrix_generation"
+
+# 相似度计算配置
+similarity:
+  method: "pearson"
+  chunk_size: 500
+  rbf_gamma: 1.0
+
+# 高斯核映射配置
+gaussian_kernel:
+  exponent: 1
+  sigma: "auto"
+
+# 子图划分配置
+subgraph:
+  k: 10
+  partition_method: "quantile"
+
+# 输出配置
+output:
+  save_dir: "/mnt/3M/chbmit-allchannels/matrix"
+  save_intermediate: true
+  use_float32: true
+
+# 并行配置
+parallel:
+  n_workers: -1

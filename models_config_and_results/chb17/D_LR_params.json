@@ -1,0 +1,4 @@
+{
+  "C": 1000.0,
+  "solver": "liblinear"
+}

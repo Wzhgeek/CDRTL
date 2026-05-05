@@ -1,0 +1,46 @@
+# Author: 王梓涵 <wangzh011031@163.com>
+
+# ============================================================
+# 共识性分析配置 (Consensus Analysis)
+# ============================================================
+# 分析随着集成模型数量增加，分类性能的收敛趋势
+
+# 数据源配置
+data:
+  # 微扰特征文件路径 (指向单一病人 chb01)
+  # 已去除 Global Dynamics，只包含 S, T, D_pert
+  perturbation_features_path: "/mnt/3M/chbmit-allchannels/per_patient_results/chb01/features.npy"
+  labels_path: "/mnt/3M/chbmit-allchannels/per_patient_results/chb01/labels.npy"
+
+# 实验配置
+experiment:
+  name: "consensus_analysis"
+  random_seed: 42
+  pool_size: 20           # 基模型池大小 (最大 Consensus Size)
+  n_repeats: 10           # 每个 size 重复抽样次数 (用于计算置信区间)
+  max_consensus_size: 20  # 横坐标最大值
+  
+# 特征配置
+features:
+  dim_total: 120          # 10 scales * 12 dims
+  # 结构: [Geometric/G(3), TDA(3), Dynamics(6)] per scale
+  # 需代码逻辑支持自动拆分 S, T, D
+
+# 分类器配置
+classification:
+  n_folds: 5
+  classifier: "RF"
+  params:
+    n_estimators: 50
+    max_depth: 8
+    n_jobs: 1
+
+# 输出配置
+output:
+  save_dir: "/mnt/3M/chbmit-allchannels/consensus_analysis"
+  generate_plots: true
+
+# 可视化配置
+visualization:
+  dpi: 300
+  fig_format: "png"

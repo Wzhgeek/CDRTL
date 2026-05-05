@@ -1,0 +1,157 @@
+# 噪声鲁棒性分析配置
+
+data:
+  patients_data_dir: "/mnt/3M/chbmit-allchannels/patients_data"
+  patients: "all"
+  exclude_patients: []
+
+experiment:
+  name: "noise_robustness_analysis"
+  random_seed: 42
+
+similarity:
+  method: "pearson"
+  chunk_size: 200
+  rbf_gamma: 1.0
+
+graph:
+  partition_method: "quantile"
+  n_scales: 10
+  gaussian_exponent: 1
+
+lorenz:
+  enabled: true
+  type: "lorenz"
+  coupling_strength: 0.42
+  coupling_mode: "xyz_all"
+  dt: 0.01
+  total_steps: 100
+  steady_steps: 50
+  delta: 10.0
+  gamma: 60.0
+  beta: 2.6666666666666665
+  rk: 0.0
+  a: 0.2
+  b: 0.2
+  c: 5.7
+
+perturbation:
+  enabled: true
+  spectral_metrics: ["sum", "mean", "std", "tda"]
+  batch_size: 128
+  show_progress: false
+
+classification:
+  n_folds: 5
+  parameter_strategy: "pretrained"
+  pretrained_params_root: "/mnt/3M/chbmit-allchannels/per_patient_results"
+  pretrained_params_subdir: "models"
+  fallback_to_default: true
+  tuned_feature_combinations: ["S", "T", "D", "S+T", "S+D", "T+D", "ALL"]
+  classifiers:
+    KNN:
+      enabled: true
+      grid_search: true
+      params:
+        n_neighbors: [3, 5, 7, 9, 11, 15, 21]
+        weights: ["uniform", "distance"]
+        p: [1, 2]
+    SVM:
+      enabled: true
+      grid_search: true
+      params:
+        C: [0.01, 0.1, 1.0, 10.0, 100.0]
+        gamma: [0.0001, 0.001, 0.01, 0.1, 1.0, "scale", "auto"]
+        kernel: ["rbf"]
+    RF:
+      enabled: true
+      grid_search: true
+      params:
+        n_estimators: [100, 300, 500]
+        max_depth: [10, 20, 30, null]
+        min_samples_split: [2, 5, 10]
+        min_samples_leaf: [1, 2, 4]
+        max_features: ["sqrt", "log2"]
+    LR:
+      enabled: true
+      grid_search: true
+      params:
+        C: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0]
+        solver: ["lbfgs", "liblinear"]
+    GBDT:
+      enabled: true
+      grid_search: true
+      params:
+        n_estimators: [100, 300, 500]
+        max_depth: [3, 5, 7, 9]
+        learning_rate: [0.005, 0.01, 0.05, 0.1, 0.2]
+        subsample: [0.7, 0.85, 1.0]
+
+parallel:
+  patient_parallel: true
+  max_patient_workers: 10
+  cpu_utilization_target: 0.85
+  reserve_cores: 2
+  allow_nested_parallel: false
+  feature_inner_workers: 1
+  blas_threads_per_worker: 1
+
+output:
+  output_dir: "/mnt/3M/Noise_Analysis"
+  feature_cache_dir: "/mnt/3M/Noise_Analysis/_feature_cache"
+  use_feature_cache: true
+  use_result_cache: true
+
+noise:
+  random_seed: 42
+  enabled_noise_types: ["awgn", "emg_burst", "eog_blink"]
+  protocols: ["noisy_to_noisy"]
+
+  awgn:
+    levels: ["clean", 30, 27, 24, 21, 18, 15, 12, 9, 6, 3, 0]
+    n_channels: 18
+    sampling_rate: 256
+
+  emg_burst:
+    levels: ["clean", "s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10"]
+    n_channels: 18
+    sampling_rate: 256
+    min_bursts: 1
+    max_bursts: 3
+    min_duration_sec: 0.1
+    max_duration_sec: 0.5
+    lowcut: 20.0
+    highcut: 70.0
+    min_group_channels: 2
+    max_group_channels: 4
+    amplitude_scales:
+      s01: 0.1
+      s02: 0.2
+      s03: 0.3
+      s04: 0.4
+      s05: 0.5
+      s06: 0.6
+      s07: 0.7
+      s08: 0.8
+      s09: 0.9
+      s10: 1.0
+
+  eog_blink:
+    levels: ["clean", "s01", "s02", "s03", "s04", "s05", "s06", "s07", "s08", "s09", "s10"]
+    n_channels: 18
+    sampling_rate: 256
+    min_blinks: 0
+    max_blinks: 2
+    min_duration_sec: 0.2
+    max_duration_sec: 0.4
+    amplitude_scales:
+      s01: 0.2
+      s02: 0.4
+      s03: 0.6
+      s04: 0.8
+      s05: 1.0
+      s06: 1.2
+      s07: 1.4
+      s08: 1.6
+      s09: 1.8
+      s10: 2.0

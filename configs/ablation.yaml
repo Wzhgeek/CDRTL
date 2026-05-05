@@ -1,0 +1,71 @@
+# Author: 王梓涵 <wangzh011031@163.com>
+# ============================================================
+# 消融实验配置
+# ============================================================
+# 继承基础配置
+
+# 数据源配置
+data:
+  # 单病人模式：如果指定了 patient_dir，则从该目录加载数据
+  # 否则使用全局路径
+  patient_dir: "/mnt/3M/chbmit-allchannels/per_patient_results/chb01"  # 单病人模式：使用第一个病人
+  # patient_dir: null  # 取消注释此行并注释上一行以使用全局模式
+  
+  # 全局模式路径（当 patient_dir 未指定时使用）
+  base_dir: "/mnt/3M/chbmit-allchannels"
+  x_data_path: "/mnt/3M/chbmit-allchannels/x_data.npy"
+  labels_path: "/mnt/3M/chbmit-allchannels/y_labels.npy"
+  dynamics_path: "/mnt/3M/chbmit-allchannels/feature/dynamics_features.npy"
+  tda_path: "/mnt/3M/chbmit-allchannels/feature/tda_features.npy"
+  perturbation_path: "/mnt/3M/chbmit-allchannels/perturbation/perturbation_features.npy"
+
+# 实验配置
+experiment:
+  name: "ablation_study"
+  random_seed: 42
+
+# 消融实验特征组合（7种）
+ablation:
+  experiments:
+    - name: "S"           # Geometric only
+      components: ["S"]
+    - name: "T"           # TDA only
+      components: ["T"]
+    - name: "D"           # Dynamics only
+      components: ["D"]
+    - name: "S+T"
+      components: ["S", "T"]
+    - name: "S+D"
+      components: ["S", "D"]
+    - name: "T+D"
+      components: ["T", "D"]
+    - name: "ALL"         # S + T + D
+      components: ["S", "T", "D"]
+
+# 分类器配置
+classification:
+  n_folds: 5
+  classifiers:
+    SVM:
+      enabled: true
+      params:
+        kernel: "rbf"
+        probability: true
+    RF:
+      enabled: true
+      params:
+        n_estimators: 100
+    KNN:
+      enabled: true
+      params:
+        n_neighbors: 5
+    LR:
+      enabled: true
+      params:
+        max_iter: 1000
+    GBDT:
+      enabled: true
+
+# 输出配置
+output:
+  save_dir: "/mnt/3M/chbmit-allchannels/ablation"

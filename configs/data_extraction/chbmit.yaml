@@ -1,0 +1,49 @@
+# Author: 王梓涵 <wangzh011031@163.com>
+# ============================================================
+# CHB-MIT 数据集配置 - 通道级样本提取
+# ============================================================
+# 继承基础配置
+
+# 数据源配置
+data:
+  root_path: "/mnt/chb-mit-scalp-eeg-database-1.0.0"
+  patients: "all"               # 可选: "all" 或列表 ["chb01", "chb02", ...]
+  exclude_patients: ["chb24"]   # 排除缺少完整信息的患者
+
+# 实验配置
+experiment:
+  name: "chbmit_allchannels"
+  description: "CHB-MIT 通道级样本提取"
+  random_seed: 42
+
+# 预处理参数
+preprocessing:
+  sampling_rate: 256            # Hz
+  window_size: 10               # 秒
+  overlap: 0                    # 重叠率 (0 = 无重叠)
+  target_channels: 18           # 统一到 18 个通道
+  filter:
+    l_freq: 0.5
+    h_freq: 70.0
+    notch_freq: 60.0
+  normalization: "zscore"
+
+# 采样配置
+sampling:
+  mode: "channel_expand"        # 模式: channel_expand | detection | prediction
+  preictal_window: 1800         # 发作前期: 发作前 30 分钟
+  postictal_gap: 3600           # 发作后 1 小时内不采
+  interictal_gap: 10800         # 发作前至少 3 小时之外才算间期
+  max_total_samples: 500        # 每患者展开后总样本数上限
+  balance_ratio: 1.0            # preictal:interictal 比例
+  random_seed: 42
+
+# 约束条件
+constraints:
+  max_time_points: 20000        # T 上限
+
+# 输出配置
+output:
+  base_dir: "/mnt/3M/chbmit-allchannels"
+  save_per_patient: true        # 是否按患者保存独立文件
+  patients_data_dir: "/mnt/3M/chbmit-allchannels/patients_data"

@@ -1,0 +1,62 @@
+# Author: 王梓涵 <wangzh011031@163.com>
+# ============================================================
+# 耦合强度×尺度 联合消融实验 (Coupling-Scale Ablation)
+# ============================================================
+# 研究不同耦合强度和尺度组合对分类性能的影响
+
+# 数据源配置
+data:
+  # 原始数据路径 (用于构图和 Lorenz 仿真)
+  # 原始数据路径 (指向 chb01)
+  x_data_path: "/mnt/3M/chbmit-allchannels/per_patient_results/chb01/x_data.npy"
+  labels_path: "/mnt/3M/chbmit-allchannels/per_patient_results/chb01/labels.npy"
+  # 预计算的多尺度图矩阵 (用户确认 matrix 目录下的即为 chb01 数据)
+  cutoff_weight_path: "/mnt/3M/chbmit-allchannels/matrix/Cutoff_weight.npy"
+  cutoff_0_1_path: "/mnt/3M/chbmit-allchannels/matrix/Cutoff_0_1.npy"
+
+# 耦合强度扫描配置
+coupling:
+  start: 0.0
+  end: 1.0
+  step: 0.01
+
+# 尺度配置
+scale:
+  n_scales: 10
+
+# Lorenz 基础配置 (耦合强度会被动态覆盖)
+lorenz:
+  coupling_mode: "xyz_all"
+  dt: 0.01
+  total_steps: 100        # 为了加速，使用较少步数
+  steady_steps: 50
+  initial_range: 1.0
+  sparsity_threshold: 1e-6
+
+# 实验配置
+experiment:
+  name: "coupling_scale_ablation"
+  random_seed: 42
+
+# 分类器配置 (只使用一个快速分类器，RF 作为评估标准)
+classification:
+  n_folds: 5
+  classifier: "RF"        # 使用 RF 作为默认评估分类器
+  params:
+    n_estimators: 50
+    max_depth: 8
+
+# 并行配置
+parallel:
+  n_workers: 11           # 并行工作进程数 (16*0.7 ≈ 11)
+
+# 输出配置
+output:
+  save_dir: "/mnt/3M/chbmit-allchannels/coupling_scale_ablation"
+  save_intermediate: true  # 保存中间结果以支持断点续跑
+
+# 可视化配置
+visualization:
+  dpi: 300
+  fig_format: "png"
+  colormap: "RdYlGn"       # 红黄绿色方案，绿色代表高准确率

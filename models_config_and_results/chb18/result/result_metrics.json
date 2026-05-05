@@ -1,0 +1,360 @@
+{
+  "patient_id": "chb18",
+  "n_samples": 468,
+  "n_class0": 234,
+  "n_class1": 234,
+  "feature_dim": 120,
+  "classifier_results": {
+    "G_SVM": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.628414550446122,
+      "Precision": 0.630012571254809,
+      "Sensitivity": 0.6283533765032377,
+      "Specificity": 0.6283533765032377,
+      "F1-Score": 0.6263681743515174,
+      "AUC": 0.6482669710866613
+    },
+    "G_RF": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.7010295126973233,
+      "Precision": 0.705310496341212,
+      "Sensitivity": 0.7010175763182238,
+      "Specificity": 0.7010175763182238,
+      "F1-Score": 0.6990153434749893,
+      "AUC": 0.7431948353573327
+    },
+    "G_KNN": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.6433081674673987,
+      "Precision": 0.6455984944319624,
+      "Sensitivity": 0.6432469935245143,
+      "Specificity": 0.6432469935245143,
+      "F1-Score": 0.641752467505439,
+      "AUC": 0.6728187060838074
+    },
+    "G_LR": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.6154198123999085,
+      "Precision": 0.6163641896705033,
+      "Sensitivity": 0.6156336725254394,
+      "Specificity": 0.6156336725254394,
+      "F1-Score": 0.6148435491769726,
+      "AUC": 0.6533312338850946
+    },
+    "G_GBDT": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.6923816060398077,
+      "Precision": 0.694326815944275,
+      "Sensitivity": 0.6924144310823311,
+      "Specificity": 0.6924144310823311,
+      "F1-Score": 0.6915811678580781,
+      "AUC": 0.7563268840907749
+    },
+    "T_SVM": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.5876458476321208,
+      "Precision": 0.5895150396150937,
+      "Sensitivity": 0.5878815911193339,
+      "Specificity": 0.5878815911193339,
+      "F1-Score": 0.5861230963642751,
+      "AUC": 0.6277501131733816
+    },
+    "T_RF": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.5555250514756349,
+      "Precision": 0.5557012632317245,
+      "Sensitivity": 0.5555966697502313,
+      "Specificity": 0.5555966697502313,
+      "F1-Score": 0.5553435198968143,
+      "AUC": 0.5994479107209637
+    },
+    "T_KNN": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.5512468542667582,
+      "Precision": 0.5522784171686291,
+      "Sensitivity": 0.551295097132285,
+      "Specificity": 0.551295097132285,
+      "F1-Score": 0.5498169205296854,
+      "AUC": 0.5848682268191391
+    },
+    "T_LR": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.5750171585449554,
+      "Precision": 0.5758460607854801,
+      "Sensitivity": 0.5751618871415356,
+      "Specificity": 0.5751618871415356,
+      "F1-Score": 0.5743105621928286,
+      "AUC": 0.6212470722538233
+    },
+    "T_GBDT": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.5404255319148936,
+      "Precision": 0.5410027554160586,
+      "Sensitivity": 0.540564292321924,
+      "Specificity": 0.540564292321924,
+      "F1-Score": 0.5395413317331673,
+      "AUC": 0.5782903930560749
+    },
+    "D_SVM": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.991466483642187,
+      "Precision": 0.9917073744391374,
+      "Sensitivity": 0.9914893617021276,
+      "Specificity": 0.9914893617021276,
+      "F1-Score": 0.9914643155926282,
+      "AUC": 1.0
+    },
+    "D_RF": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9936170212765958,
+      "Precision": 0.9938350340136054,
+      "Sensitivity": 0.9936170212765958,
+      "Specificity": 0.9936170212765958,
+      "F1-Score": 0.9936148532270368,
+      "AUC": 0.9997283838841104
+    },
+    "D_KNN": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.991466483642187,
+      "Precision": 0.9917073744391374,
+      "Sensitivity": 0.9914893617021276,
+      "Specificity": 0.9914893617021276,
+      "F1-Score": 0.9914643155926282,
+      "AUC": 0.9999094612947035
+    },
+    "D_LR": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9957446808510639,
+      "Precision": 0.9959183673469388,
+      "Sensitivity": 0.9957446808510639,
+      "Specificity": 0.9957446808510639,
+      "F1-Score": 0.9957427536231883,
+      "AUC": 1.0
+    },
+    "D_GBDT": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9893159460077786,
+      "Precision": 0.9895797148646693,
+      "Sensitivity": 0.9893617021276595,
+      "Specificity": 0.9893617021276595,
+      "F1-Score": 0.9893137779582195,
+      "AUC": 0.9993642608302006
+    },
+    "G+T_SVM": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.6111187371310913,
+      "Precision": 0.6129220980355793,
+      "Sensitivity": 0.6113783533765031,
+      "Specificity": 0.6113783533765031,
+      "F1-Score": 0.6095620568623602,
+      "AUC": 0.644061841872183
+    },
+    "G+T_RF": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.6731869137497141,
+      "Precision": 0.6759607641073979,
+      "Sensitivity": 0.6732192414431083,
+      "Specificity": 0.6732192414431083,
+      "F1-Score": 0.6712804052252341,
+      "AUC": 0.7222292203830181
+    },
+    "G+T_KNN": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.5897048730267673,
+      "Precision": 0.5901168114626223,
+      "Sensitivity": 0.5897317298797409,
+      "Specificity": 0.5897317298797409,
+      "F1-Score": 0.5891323772451741,
+      "AUC": 0.6239868522054047
+    },
+    "G+T_LR": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.6071837108213223,
+      "Precision": 0.6091623444662958,
+      "Sensitivity": 0.6073080481036077,
+      "Specificity": 0.6073080481036077,
+      "F1-Score": 0.6061630901605886,
+      "AUC": 0.6618576180447577
+    },
+    "G+T_GBDT": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.677304964539007,
+      "Precision": 0.6806879152336085,
+      "Sensitivity": 0.6773358001850139,
+      "Specificity": 0.6773358001850139,
+      "F1-Score": 0.6757953088212547,
+      "AUC": 0.7487491881040015
+    },
+    "G+D_SVM": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Sensitivity": 1.0,
+      "Specificity": 1.0,
+      "F1-Score": 1.0,
+      "AUC": 1.0
+    },
+    "G+D_RF": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.991466483642187,
+      "Precision": 0.9917073744391374,
+      "Sensitivity": 0.9914893617021276,
+      "Specificity": 0.9914893617021276,
+      "F1-Score": 0.9914643155926282,
+      "AUC": 0.9999094612947035
+    },
+    "G+D_KNN": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9893159460077786,
+      "Precision": 0.9896683673469389,
+      "Sensitivity": 0.9892691951896392,
+      "Specificity": 0.9892691951896392,
+      "F1-Score": 0.9893107432559894,
+      "AUC": 0.9993603243647529
+    },
+    "G+D_LR": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Sensitivity": 1.0,
+      "Specificity": 1.0,
+      "F1-Score": 1.0,
+      "AUC": 1.0
+    },
+    "G+D_GBDT": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9829100892244338,
+      "Precision": 0.9836442972193502,
+      "Sensitivity": 0.9829324699352451,
+      "Specificity": 0.9829324699352451,
+      "F1-Score": 0.9828939122539877,
+      "AUC": 0.998730489893125
+    },
+    "T+D_SVM": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.991466483642187,
+      "Precision": 0.9917073744391374,
+      "Sensitivity": 0.9914893617021276,
+      "Specificity": 0.9914893617021276,
+      "F1-Score": 0.9914643155926282,
+      "AUC": 0.999818922589407
+    },
+    "T+D_RF": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.991466483642187,
+      "Precision": 0.9917073744391374,
+      "Sensitivity": 0.9914893617021276,
+      "Specificity": 0.9914893617021276,
+      "F1-Score": 0.9914643155926282,
+      "AUC": 0.9996831145314623
+    },
+    "T+D_KNN": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9829329672843743,
+      "Precision": 0.9831061564311201,
+      "Sensitivity": 0.9829324699352451,
+      "Specificity": 0.9829324699352451,
+      "F1-Score": 0.9829305427073697,
+      "AUC": 0.9990906764815872
+    },
+    "T+D_LR": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.991466483642187,
+      "Precision": 0.9917073744391374,
+      "Sensitivity": 0.9914893617021276,
+      "Specificity": 0.9914893617021276,
+      "F1-Score": 0.9914643155926282,
+      "AUC": 1.0
+    },
+    "T+D_GBDT": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9871882864333104,
+      "Precision": 0.9874077290490664,
+      "Sensitivity": 0.9872340425531915,
+      "Specificity": 0.9872340425531915,
+      "F1-Score": 0.987186359205435,
+      "AUC": 0.9990887082488633
+    },
+    "ALL_SVM": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9957218027911233,
+      "Precision": 0.9957890070921985,
+      "Sensitivity": 0.9957446808510639,
+      "Specificity": 0.9957446808510639,
+      "F1-Score": 0.9957215619694397,
+      "AUC": 1.0
+    },
+    "ALL_RF": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.991466483642187,
+      "Precision": 0.9917073744391374,
+      "Sensitivity": 0.9914893617021276,
+      "Specificity": 0.9914893617021276,
+      "F1-Score": 0.9914643155926282,
+      "AUC": 0.9999094612947035
+    },
+    "ALL_KNN": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.987211164493251,
+      "Precision": 0.987322695035461,
+      "Sensitivity": 0.9871877890841813,
+      "Specificity": 0.9871877890841813,
+      "F1-Score": 0.9872099286281275,
+      "AUC": 0.9989509319581948
+    },
+    "ALL_LR": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9957218027911233,
+      "Precision": 0.9957890070921985,
+      "Sensitivity": 0.9957446808510639,
+      "Specificity": 0.9957446808510639,
+      "F1-Score": 0.9957215619694397,
+      "AUC": 1.0
+    },
+    "ALL_GBDT": {
+      "Feature Set": "FeatureSet",
+      "Model": "Model",
+      "Accuracy": 0.9871654083733699,
+      "Precision": 0.987405801821191,
+      "Sensitivity": 0.9871877890841813,
+      "Specificity": 0.9871877890841813,
+      "F1-Score": 0.9871627429746818,
+      "AUC": 0.9993642608302006
+    }
+  },
+  "error": ""
+}

@@ -1,0 +1,112 @@
+# Author: 王梓涵 <wangzh011031@163.com>
+# ============================================================
+# 基础公共配置
+# ============================================================
+
+experiment:
+  random_seed: 42
+
+# 并行处理配置
+parallel:
+  cpu_usage: 0.7                # CPU 使用率限制 (0.0-1.0)
+  n_workers: 8                  # 并行工作进程数
+  chunk_size: 50                # 每批处理的样本数
+
+# 输出配置
+output:
+  base_dir: "/mnt/3M"           # 输出根目录
+  verbose: true                 # 是否显示详细日志
+  save_intermediate: true       # 是否保存中间结果
+  save_metadata: true           # 是否保存元数据
+
+# 预处理公共参数
+preprocessing:
+  filter:
+    l_freq: 0.5                 # 带通低频 (Hz)
+    h_freq: 70.0                # 带通高频 (Hz)
+    notch_freq: 60.0            # 陷波频率 (Hz)
+  normalization: "zscore"       # 归一化方式
+
+# 多尺度图配置
+graph:
+  partition_method: "quantile"  # 划分方法: uniform, quantile
+  n_scales: 10                  # 尺度数量
+  gaussian_exponent: 1          # 高斯核映射指数
+
+# 相似度计算配置
+similarity:
+  method: "pearson"             # 相似度方法: pearson, spearman, rbf
+  chunk_size: 500               # 分块计算大小
+  rbf_gamma: 1.0                # RBF 核参数
+
+# Lorenz 动力学配置
+lorenz:
+  enabled: true
+  coupling_strength: 0.42
+  coupling_mode: "xyz_all"
+  dt: 0.01
+  total_steps: 3000             # 总演化步数
+  steady_steps: 1000            # 稳态步数
+  initial_range: 1.0
+  delta: 10.0
+  gamma: 28.0
+  beta: 2.666667                # 8/3
+  rk: 7.0
+  # 数值稳定性
+  sparsity_threshold: 0.000001
+  state_clip_min: -200.0
+  state_clip_max: 200.0
+  dynamics_clip_min: -5000.0
+  dynamics_clip_max: 5000.0
+  # 特征提取参数
+  components: ["x", "y", "z"]
+  statistics: ["mean", "max", "min", "median", "var", "std"]
+
+# TDA 特征配置
+tda:
+  spectral:
+    enabled: true
+    features: ["sum", "min_nonzero", "max", "mean", "std"]
+  topological:
+    enabled: true
+    max_dimension: 1
+    max_edge_length: 1.0
+    persistence_threshold: 0.00002
+    features: ["dim0_death", "dim1_birth", "dim1_death"]
+
+# 微扰分析配置
+perturbation:
+  spectral_metrics: ["sum", "mean", "std", "tda"]
+  dynamics_metrics: ["mean", "max", "min", "median", "var", "std"]
+
+# 分类配置
+classification:
+  n_folds: 5
+  classifiers:
+    KNN:
+      enabled: true
+      grid_search: true
+      params:
+        n_neighbors: [3, 5, 7]
+    SVM:
+      enabled: true
+      grid_search: true
+      params:
+        C: [0.1, 1.0, 10.0]
+    RF:
+      enabled: true
+      grid_search: true
+      params:
+        n_estimators: [50, 100]
+        max_depth: [5, 10]
+    LR:
+      enabled: true
+      grid_search: true
+      params:
+        C: [0.01, 0.1, 1.0, 10.0]
+    GBDT:
+      enabled: true
+      grid_search: true
+      params:
+        n_estimators: [50, 100]
+        max_depth: [3, 5]

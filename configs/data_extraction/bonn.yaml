@@ -1,0 +1,29 @@
+# Author: 王梓涵 <wangzh011031@163.com>
+# ============================================================
+# Bonn 数据集配置
+# ============================================================
+# 继承基础配置
+
+# 数据源配置
+data:
+  root_path: "/mnt/Bonn"
+  # 已预处理的数据文件
+  x_data_file: "Bonn.npy"        # 形状: (300, 1, 4097)
+  y_labels_file: "Bonn_label.npy" # 形状: (300,), 标签: 0=F, 1=O, 2=S
+
+# 实验配置
+experiment:
+  name: "bonn_exp"
+  description: "Bonn 数据集 3 分类实验"
+  random_seed: 42
+
+# 预处理参数
+preprocessing:
+  sampling_rate: 173.61         # Hz (4097 / 23.6s ≈ 173.61)
+  window_size: 23.6             # 秒 (完整单通道信号)
+  target_channels: 1            # Bonn 是单通道数据
+
+# 输出配置
+output:
+  base_dir: "/mnt/3M/bonn"
+  save_dir: "/mnt/3M/bonn/output"
