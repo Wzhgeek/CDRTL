@@ -1,0 +1,71 @@
+{
+  "data_dir": "/mnt/3M/chbmit-allchannels/patients_data",
+  "output_dir": "/srv/New_eeg_code/3M/review_code/set_svd_1dcnn/results",
+  "git_commit": "6f6d64baca96c3dfdd03b68edb6ad290a3c26117",
+  "command": "/srv/New_eeg_code/3M/review_code/set_svd_1dcnn/scripts/run_set_svd_1dcnn_baseline.py --config review_code/set_svd_1dcnn/configs/set_svd_1dcnn.yaml --patients all",
+  "config": {
+    "data": {
+      "patients_data_dir": "/mnt/3M/chbmit-allchannels/patients_data",
+      "patients": "all",
+      "exclude_patients": [],
+      "sampling_rate": 256,
+      "window_seconds": 10,
+      "target_channels": 18
+    },
+    "set": {
+      "window": "hann",
+      "nperseg": 128,
+      "noverlap": 120,
+      "nfft": 256,
+      "fmin": 0.5,
+      "fmax": 70.0,
+      "frequency_tolerance_bins": 1.0,
+      "relative_amplitude_floor": 1e-08,
+      "eps": 1e-12
+    },
+    "svd": {
+      "rank": 10,
+      "output_length": 230,
+      "log_transform": true,
+      "normalize": "per_sample_zscore",
+      "eps": 1e-12
+    },
+    "model": {
+      "conv_filters": 64,
+      "conv_kernel_size": 2,
+      "hidden_dim": 16,
+      "pool_size": 2,
+      "dropout": 0.2,
+      "num_classes": 2
+    },
+    "training": {
+      "seed": 42,
+      "batch_size": 32,
+      "optimizer": "adam",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "max_epochs": 100,
+      "early_stopping_patience": 15,
+      "validation_fraction": 0.2,
+      "decision_threshold": 0.5,
+      "deterministic": true
+    },
+    "evaluation": {
+      "n_folds": 5,
+      "group_by_window": true,
+      "cdrtl_comparator": "ALL+LR"
+    },
+    "output": {
+      "output_dir": "review_code/set_svd_1dcnn/results",
+      "cache_dir": "review_code/set_svd_1dcnn/cache",
+      "fold_manifest_path": "review_code/set_svd_1dcnn/results/channel_fold_assignments.csv",
+      "cache_features": true,
+      "save_checkpoints": false,
+      "save_oof_predictions": true
+    }
+  },
+  "python_version": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "torch_version": "2.6.0+cu124",
+  "device": "cuda",
+  "start_time": "2026-07-27T01:09:00.575190"
+}

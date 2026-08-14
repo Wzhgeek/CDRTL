@@ -1,0 +1,21 @@
+{
+  "original_coupled": 0.9722,
+  "shuffle_nocoupling_seed12345": 0.5215,
+  "shuffle_nocoupling_seed777": 0.4809,
+  "shuffle_nocoupling_seed999": 0.4872,
+  "shuffle_nocoupling_seed42": 0.4764,
+  "shuffle_nocoupling_seed1": 0.5514,
+  "shuffle_nocoupling_seed2": 0.5278,
+  "shuffle_nocoupling_seed3": 0.5406,
+  "shuffle_nocoupling_seed4": 0.5362,
+  "shuffle_nocoupling_seed5": 0.5298,
+  "shuffle_nocoupling_seed6": 0.5085,
+  "shuffle_nocoupling_mean": 0.516,
+  "shuffle_nocoupling_std": 0.0251,
+  "drop": 0.4562,
+  "shuffle_ci": {
+    "mean": 0.516,
+    "ci_lo": 0.5002,
+    "ci_hi": 0.531
+  }
+}

@@ -1,0 +1,2 @@
+patient_id,original_coupled,shuffle_seed12345,shuffle_seed777,shuffle_seed999,shuffle_seed42,shuffle_seed1,shuffle_seed2,shuffle_seed3,shuffle_seed4,shuffle_seed5,shuffle_seed6,shuffle_nocoupling_mean,shuffle_nocoupling_std,drop,ci_lo,ci_hi
+chb01,0.9722,0.5215,0.4809,0.4872,0.4764,0.5514,0.5278,0.5406,0.5362,0.5298,0.5085,0.516,0.0251,0.4562,0.5002,0.531

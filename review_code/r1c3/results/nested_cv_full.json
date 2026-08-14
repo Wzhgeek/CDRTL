@@ -1,0 +1,836 @@
+{
+  "summary": {
+    "mean": 0.994,
+    "std": 0.0029
+  },
+  "per_patient": [
+    {
+      "patient": "chb01",
+      "nested_acc": 0.9936,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9947,
+          "combo": "S+D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "ALL",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb02",
+      "nested_acc": 0.9915,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 1.0,
+          "combo": "ALL",
+          "outer_acc": 0.9787
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9947,
+          "combo": "ALL",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9893,
+          "combo": "T+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb03",
+      "nested_acc": 0.9936,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 1.0,
+          "combo": "S+D",
+          "outer_acc": 0.9892
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb04",
+      "nested_acc": 0.9936,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "S+D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb05",
+      "nested_acc": 0.9893,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 1.0,
+          "combo": "ALL",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9574
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb06",
+      "nested_acc": 0.9915,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "T+D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "S+D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "T+D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb07",
+      "nested_acc": 0.9936,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb08",
+      "nested_acc": 0.9936,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9787
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9946,
+          "combo": "T+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb09",
+      "nested_acc": 0.9978,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9892
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        }
+      ]
+    },
+    {
+      "patient": "chb10",
+      "nested_acc": 0.9978,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb11",
+      "nested_acc": 0.9957,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        }
+      ]
+    },
+    {
+      "patient": "chb12",
+      "nested_acc": 0.9957,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 1.0,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 1.0,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb13",
+      "nested_acc": 0.9936,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb14",
+      "nested_acc": 0.9915,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9947,
+          "combo": "T+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "T+D",
+          "outer_acc": 0.9787
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb15",
+      "nested_acc": 0.9957,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb16",
+      "nested_acc": 0.9978,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb17",
+      "nested_acc": 0.9978,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb18",
+      "nested_acc": 0.9979,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 1.0,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.992,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 1.0
+        }
+      ]
+    },
+    {
+      "patient": "chb19",
+      "nested_acc": 0.9915,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "S+D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        }
+      ]
+    },
+    {
+      "patient": "chb20",
+      "nested_acc": 0.9914,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb21",
+      "nested_acc": 0.9957,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb22",
+      "nested_acc": 0.9872,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.992,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9947,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 1.0,
+          "combo": "D",
+          "outer_acc": 0.9787
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 0.9947,
+          "combo": "S+D",
+          "outer_acc": 0.9892
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.992,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    },
+    {
+      "patient": "chb23",
+      "nested_acc": 0.9957,
+      "configs": [
+        {
+          "fold": 0,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9894
+        },
+        {
+          "fold": 1,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 2,
+          "inner_best_score": 0.9973,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 3,
+          "inner_best_score": 1.0,
+          "combo": "S+D",
+          "outer_acc": 1.0
+        },
+        {
+          "fold": 4,
+          "inner_best_score": 0.9973,
+          "combo": "D",
+          "outer_acc": 0.9892
+        }
+      ]
+    }
+  ]
+}

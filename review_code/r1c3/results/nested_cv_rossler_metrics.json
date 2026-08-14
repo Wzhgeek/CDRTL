@@ -1,0 +1,617 @@
+{
+  "summary": {
+    "acc": {
+      "mean": 0.9979,
+      "std": 0.0025,
+      "ci_lo": 0.9968,
+      "ci_hi": 0.9989
+    },
+    "prec": {
+      "mean": 0.9974,
+      "std": 0.0027,
+      "ci_lo": 0.9963,
+      "ci_hi": 0.9985
+    },
+    "sens": {
+      "mean": 0.9985,
+      "std": 0.0039,
+      "ci_lo": 0.9967,
+      "ci_hi": 0.9998
+    },
+    "spec": {
+      "mean": 0.9974,
+      "std": 0.0027,
+      "ci_lo": 0.9963,
+      "ci_hi": 0.9985
+    },
+    "f1": {
+      "mean": 0.9979,
+      "std": 0.0025,
+      "ci_lo": 0.9968,
+      "ci_hi": 0.9989
+    },
+    "auc": {
+      "mean": 0.9997,
+      "std": 0.001,
+      "ci_lo": 0.9992,
+      "ci_hi": 1.0
+    }
+  },
+  "per_patient": [
+    {
+      "patient_id": "chb01",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb02",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "GBDT",
+        "LR",
+        "LR",
+        "LR",
+        "GBDT"
+      ]
+    },
+    {
+      "patient_id": "chb03",
+      "acc": 0.9978,
+      "prec": 0.9957,
+      "sens": 1.0,
+      "spec": 0.9957,
+      "f1": 0.9978,
+      "auc": 0.9999,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "T+D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "RF",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb04",
+      "acc": 0.9978,
+      "prec": 0.9957,
+      "sens": 1.0,
+      "spec": 0.9957,
+      "f1": 0.9978,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "S+D",
+        "D",
+        "D",
+        "D",
+        "S+D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb05",
+      "acc": 0.9978,
+      "prec": 0.9957,
+      "sens": 1.0,
+      "spec": 0.9957,
+      "f1": 0.9978,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "SVM",
+        "LR",
+        "LR",
+        "LR",
+        "SVM"
+      ]
+    },
+    {
+      "patient_id": "chb06",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "ALL",
+        "D",
+        "S+D",
+        "T+D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "RF",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb07",
+      "acc": 0.9979,
+      "prec": 0.9958,
+      "sens": 1.0,
+      "spec": 0.9957,
+      "f1": 0.9979,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "S+D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb08",
+      "acc": 0.9979,
+      "prec": 0.9958,
+      "sens": 1.0,
+      "spec": 0.9957,
+      "f1": 0.9979,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb09",
+      "acc": 0.9978,
+      "prec": 0.9957,
+      "sens": 1.0,
+      "spec": 0.9957,
+      "f1": 0.9978,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "S+D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb10",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb11",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "T+D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb12",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "RF",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb13",
+      "acc": 0.9893,
+      "prec": 0.9957,
+      "sens": 0.983,
+      "spec": 0.9957,
+      "f1": 0.9892,
+      "auc": 0.9976,
+      "combo_mode": "S+D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "S+D",
+        "S+D",
+        "S+D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "RF",
+        "KNN",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb14",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "S+D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb15",
+      "acc": 0.9957,
+      "prec": 0.9957,
+      "sens": 0.9957,
+      "spec": 0.9957,
+      "f1": 0.9957,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "GBDT",
+        "SVM",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb16",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb17",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "SVM",
+        "LR",
+        "SVM",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb18",
+      "acc": 1.0,
+      "prec": 1.0,
+      "sens": 1.0,
+      "spec": 1.0,
+      "f1": 1.0,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb19",
+      "acc": 0.9957,
+      "prec": 0.9916,
+      "sens": 1.0,
+      "spec": 0.9915,
+      "f1": 0.9957,
+      "auc": 0.9957,
+      "combo_mode": "D",
+      "clf_mode": "GBDT",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "GBDT",
+        "LR",
+        "LR",
+        "SVM",
+        "GBDT"
+      ]
+    },
+    {
+      "patient_id": "chb20",
+      "acc": 0.9957,
+      "prec": 0.9916,
+      "sens": 1.0,
+      "spec": 0.9915,
+      "f1": 0.9957,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "RF",
+      "fold_combos": [
+        "D",
+        "S+D",
+        "D",
+        "D",
+        "S+D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "RF",
+        "LR",
+        "RF",
+        "RF"
+      ]
+    },
+    {
+      "patient_id": "chb21",
+      "acc": 0.9978,
+      "prec": 0.9957,
+      "sens": 1.0,
+      "spec": 0.9957,
+      "f1": 0.9978,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "S+D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb22",
+      "acc": 0.9957,
+      "prec": 0.9957,
+      "sens": 0.9957,
+      "spec": 0.9957,
+      "f1": 0.9957,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "S+D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "RF",
+        "LR",
+        "SVM",
+        "LR"
+      ]
+    },
+    {
+      "patient_id": "chb23",
+      "acc": 0.9957,
+      "prec": 1.0,
+      "sens": 0.9915,
+      "spec": 1.0,
+      "f1": 0.9957,
+      "auc": 1.0,
+      "combo_mode": "D",
+      "clf_mode": "LR",
+      "fold_combos": [
+        "T+D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "fold_clfs": [
+        "LR",
+        "LR",
+        "LR",
+        "LR",
+        "LR"
+      ]
+    }
+  ]
+}
