@@ -123,6 +123,7 @@ def run_clf(clf_name, workers=8):
             patient = {k: round(float(np.mean(v)), 4) for k, v in fm.items()}
             combo_mode = max(set(combos), key=combos.count)
             results.append({'patient_id': pid, **patient, 'combo_mode': combo_mode,
+                            'fold_combos': combos,
                             'fold_accs': [round(x, 4) for x in fm['acc']]})
             print(f"  [{clf_name}] {pid}: acc={patient['acc']:.4f} sens={patient['sens']:.4f} "
                   f"combo={combo_mode}", flush=True)

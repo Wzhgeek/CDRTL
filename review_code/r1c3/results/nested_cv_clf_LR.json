@@ -16,6 +16,13 @@
       "f1": 0.9957,
       "auc": 0.9999,
       "combo_mode": "S+D",
+      "fold_combos": [
+        "S+D",
+        "S+D",
+        "D",
+        "S+D",
+        "ALL"
+      ],
       "fold_accs": [
         1.0,
         0.9894,
@@ -33,6 +40,13 @@
       "f1": 0.9937,
       "auc": 0.9998,
       "combo_mode": "D",
+      "fold_combos": [
+        "ALL",
+        "S+D",
+        "D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         0.9787,
         1.0,
@@ -50,6 +64,13 @@
       "f1": 0.9957,
       "auc": 1.0,
       "combo_mode": "S+D",
+      "fold_combos": [
+        "S+D",
+        "S+D",
+        "S+D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
@@ -67,6 +88,13 @@
       "f1": 0.9936,
       "auc": 1.0,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "S+D",
+        "S+D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
@@ -84,6 +112,13 @@
       "f1": 0.9957,
       "auc": 0.9999,
       "combo_mode": "D",
+      "fold_combos": [
+        "ALL",
+        "D",
+        "S+D",
+        "S+D",
+        "D"
+      ],
       "fold_accs": [
         1.0,
         1.0,
@@ -101,6 +136,13 @@
       "f1": 0.9914,
       "auc": 0.9999,
       "combo_mode": "T+D",
+      "fold_combos": [
+        "T+D",
+        "S+D",
+        "T+D",
+        "D",
+        "T+D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
@@ -118,6 +160,13 @@
       "f1": 0.9957,
       "auc": 0.9997,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "T+D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
@@ -135,6 +184,13 @@
       "f1": 0.9936,
       "auc": 0.9999,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "T+D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         0.9787,
         1.0,
@@ -152,6 +208,13 @@
       "f1": 0.9978,
       "auc": 1.0,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         1.0,
         1.0,
@@ -169,6 +232,13 @@
       "f1": 0.9978,
       "auc": 0.9999,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "S+D",
+        "D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         1.0,
         1.0,
@@ -186,6 +256,13 @@
       "f1": 0.9957,
       "auc": 1.0,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
@@ -203,6 +280,13 @@
       "f1": 0.9957,
       "auc": 1.0,
       "combo_mode": "S+D",
+      "fold_combos": [
+        "S+D",
+        "S+D",
+        "ALL",
+        "S+D",
+        "D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
@@ -220,6 +304,13 @@
       "f1": 0.9957,
       "auc": 1.0,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         1.0,
         1.0,
@@ -237,6 +328,13 @@
       "f1": 0.9935,
       "auc": 0.9999,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "T+D",
+        "S+D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
@@ -254,6 +352,13 @@
       "f1": 0.9957,
       "auc": 1.0,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         1.0,
         0.9894,
@@ -271,6 +376,13 @@
       "f1": 0.9978,
       "auc": 1.0,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         1.0,
         1.0,
@@ -288,6 +400,13 @@
       "f1": 0.9978,
       "auc": 0.9999,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "S+D",
+        "T+D",
+        "S+D",
+        "D"
+      ],
       "fold_accs": [
         1.0,
         1.0,
@@ -305,6 +424,13 @@
       "f1": 0.9978,
       "auc": 0.9998,
       "combo_mode": "S+D",
+      "fold_combos": [
+        "S+D",
+        "D",
+        "S+D",
+        "S+D",
+        "D"
+      ],
       "fold_accs": [
         1.0,
         0.9894,
@@ -322,6 +448,13 @@
       "f1": 0.9914,
       "auc": 1.0,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "S+D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         0.9894,
         0.9894,
@@ -339,6 +472,13 @@
       "f1": 0.9914,
       "auc": 1.0,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
@@ -356,6 +496,13 @@
       "f1": 0.9957,
       "auc": 1.0,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "S+D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
@@ -373,6 +520,13 @@
       "f1": 0.9958,
       "auc": 0.9999,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "T+D",
+        "D",
+        "S+D"
+      ],
       "fold_accs": [
         1.0,
         0.9894,
@@ -390,6 +544,13 @@
       "f1": 0.9957,
       "auc": 0.9999,
       "combo_mode": "D",
+      "fold_combos": [
+        "D",
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
       "fold_accs": [
         0.9894,
         1.0,
